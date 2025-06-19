@@ -24,6 +24,7 @@
 ## 4. 이슈 및 문제점
 * 팝업 중복 실행 문제: 상태 변수(isPopupOpen) 사용해 팝업 중복 방지
 * 로그인 상태 유지 문제: sessionStorage와 window.onbeforeunload 활용해 탭 종료 시 자동 로그아웃 처리
+* Firebase 구글 로그인 오류 → Live Server로 해결
 
 ## 5. 느낀점 및 활용 도구
 ### 5-1. 느낀점
