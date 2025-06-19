@@ -22,8 +22,8 @@
 * 로그인 상태에 따라 상단 메뉴 내용 자동 변경
 
 ## 4. 이슈 및 문제점
-팝업 중복 실행 문제: 상태 변수(isPopupOpen) 사용해 팝업 중복 방지
-로그인 상태 유지 문제: sessionStorage와 window.onbeforeunload 활용해 탭 종료 시 자동 로그아웃 처리
+* 팝업 중복 실행 문제: 상태 변수(isPopupOpen) 사용해 팝업 중복 방지
+* 로그인 상태 유지 문제: sessionStorage와 window.onbeforeunload 활용해 탭 종료 시 자동 로그아웃 처리
 
 ## 5. 느낀점 및 활용 도구
 ### 5-1. 느낀점
@@ -32,13 +32,13 @@
 * 단순히 동작하는 것에서 그치지 않고 사용자 경험까지 고려하게 됨
 
 ### 5-2. 활용 오픈소스 및 라이선스
-Google Fonts (Caprasimo) – 사용자 정의 폰트 적용 (라이선스: 무료)
-Firebase Authentication – 로그인 시스템 구성 (Google 제공, 무료 플랜 사용)
+* Google Fonts (Caprasimo) – 사용자 정의 폰트 적용 (라이선스: 무료)
+* Firebase Authentication – 로그인 시스템 구성 (Google 제공, 무료 플랜 사용)
 
 ## 6. 개발 환경
-프로그래밍 언어: HTML5, CSS3, JavaScript
-에디터 및 IDE: Visual Studio Code
-배포: GitHub Pages
+* 프로그래밍 언어: HTML5, CSS3, JavaScript
+* 에디터 및 IDE: Visual Studio Code
+* 배포: GitHub Pages
 
 ## 7. 다음 프로젝트 계획
 * 결제 시스템 연동: 실제 구매가 가능한 카카오페이 등 결제 API 연동
